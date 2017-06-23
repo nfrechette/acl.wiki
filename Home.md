@@ -2,7 +2,7 @@
 
 The library aims to support a few core algorithms that will be well suited for production use and other algorithms that are interesting to compare against.
 
-*  Uniformly sampled
+*  [Uniformly sampled](https://github.com/nfrechette/acl/wiki/Algorithm:-uniformly-sampled)
 *  Linear key reduction (TODO)
 *  Curve key reduction (TODO)
 *  Wavelets (TODO)
