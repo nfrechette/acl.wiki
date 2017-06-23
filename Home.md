@@ -11,7 +11,7 @@ The library aims to support a few core algorithms that will be well suited for p
 
 *  [The ACL file format](https://github.com/nfrechette/acl/wiki/The-ACL-file-format)
 *  [Rotation and vector formats](https://github.com/nfrechette/acl/wiki/Rotation-and-vector-formats)
-*  Error metrics
+*  [Error metrics](https://github.com/nfrechette/acl/wiki/Error-metrics)
 
 # How to integrate the library
 
