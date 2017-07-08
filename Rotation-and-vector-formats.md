@@ -16,6 +16,10 @@ Each component `[X, Y, Z]` is stored with `uint16_t`.
 
 The code supports storing each component `[X, Y, Z]` on an arbitrary number of bits but we hard coded `[11, 11, 10]` for our purposes.
 
+### Vector3 Variable
+
+The compression algorithm will use any of the other supported Vector3 formats. An algorithm will select which format to use for each track while keeping the memory footprint and error as low as possible.
+
 # Rotation formats
 
 Internally, rotation formats reuse the vector formats with some tweaks.
@@ -39,3 +43,7 @@ Same as Vector3 48 above to store `[X, Y, Z]`.
 ### Quat 32
 
 Same as Vector3 32 above to store `[X, Y, Z]`.
+
+### Quat Variable
+
+The compression algorithm will use any of the other supported Quat formats that drop the W component. An algorithm will select which format to use for each track while keeping the memory footprint and error as low as possible.
